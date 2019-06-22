@@ -1,5 +1,5 @@
 # DiscoverSUTD
-DiscoverSUTD is a 3 week long introduction to the SUTD community. It lasted from 21st May - 7 June 2019,  and was previously known as Discovery Week in its inception year of 2018.
+DiscoverSUTD is a 3-week long introduction to the SUTD community. It lasted from 21st May - 7 June 2019 and was previously known as [Discovery Week](https://github.com/OpenSUTD/DiscoverSUTD-microsite/wiki/Discovery-Week) in its inception year of 2018.
 # Objectives
 1. Freshmores - understand the spaces (virtual and physical), avenues for resources, and communities in SUTD in order to embody the desired culture. 
 Culture: embodying the spirit of innovation, collaboration, having self-initiated projects, self-directed learning and broad-based skill integration
