@@ -36,6 +36,8 @@ We proposed our budget utilisation and the overall event operations. We aligned 
 It was unclear to me what the workshop would be about hence a quick meeting to clarify worked. There were some proposed avenues for collaboration but we ultimately did not pursue.
 
 ### [Discussion with Pillar staff](https://open.sutd.dev/discovery-week-working-title/meeting/minutes/2019/03/28/meeting.html) 28 Mar 2019
+[Slides presented](https://docs.google.com/presentation/d/1HJU6mvjkOhJucEKlXrPudFrdcRWMrfYKoDPdV3J7Jpc/edit#slide=id.p)
+
 This was the first time we spoke with the Pillar Staff. After that, there were only 2 final e-mails to clarify our requirements for DiscoverPillars and to provide confirmation on the event day operations.
 
 ### Fifth Row Forum Presentation 10 Apr 2019
