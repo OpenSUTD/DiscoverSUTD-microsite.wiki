@@ -6,10 +6,10 @@ This report serves as a knowledge artefact both as an inspiration of what an eve
 
 ## Key Websites
 
-Calendar: https://discover.sutd.dev/calendar/index.html
+Calendar: https://discover.opensutd.org/calendar.html
 
-Landing Page: https://discover.sutd.dev/
+Landing Page: https://discover.opensutd.org/
 
-Lifestyle Guide: https://discover.sutd.dev/DiscoverSUTD-Guide/index.html#0
+Lifestyle Guide: https://discover.opensutd.org/guide.html#0
 
-Project Page: https://open.sutd.dev/discovery-week-working-title/
+Project Page: https://castlemas.github.io/DiscoverSUTD-2021/
